@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(20, 102, 108);
+    color: white;
+    text-align: center;
+    padding: 1.5em;
+}
+
+.container {
+    max-width: 300px;
+    margin: 0 auto;
+    background: rgb(85, 103, 105);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #6f6c6c;
+}
+
+input[type="submit"] {
+    background-color: rgb(20, 102, 108);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #005ea0;
+}
+
+.resultado img {
+    margin-top: 10px;
+}
+
+.boton {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.boton li {
+    margin: 0 10px;    /* Espaciado entre botones */
+}
+
+.boton a {
+    display: inline-block;    /* Convertir en bloque */
+    padding: 10px 20px;    /* Espaciado interno del botón */
+    background-color: green;    /* Color de fondo del botón */
+    color: white;    /* Color del texto */
+    border-radius: 5px;    /* Bordes redondeados */
+    text-decoration: none;    /* Sin subrayado */
+}
+
+.boton a:hover {
+    background-color: darkgreen;    /* Color al pasar el mouse */
+}
